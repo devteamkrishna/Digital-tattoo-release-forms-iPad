@@ -1,0 +1,917 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0429D94A2536BEAE003FB1BD /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0429D9492536BEAE003FB1BD /* StoreKit.framework */; };
+		04334F1924FF5B4A00347E57 /* IllnessViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04334F1824FF5B4A00347E57 /* IllnessViewController.swift */; };
+		0441824A253812CF0014E3C6 /* SelectPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04418249253812CF0014E3C6 /* SelectPlanViewController.swift */; };
+		0441824F253823DE0014E3C6 /* UpgradePlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0441824E253823DE0014E3C6 /* UpgradePlanViewController.swift */; };
+		04418254253828F30014E3C6 /* CurrentPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04418253253828F30014E3C6 /* CurrentPlanViewController.swift */; };
+		044929D424F3CB6200D79B08 /* SigninViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044929D324F3CB6200D79B08 /* SigninViewController.swift */; };
+		044929D724F4D6FC00D79B08 /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044929D624F4D6FC00D79B08 /* Helper.swift */; };
+		0492ADF725060CF200401D8B /* WSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0492ADF625060CF100401D8B /* WSManager.swift */; };
+		0492AE0C2509E23C00401D8B /* SignatureViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0492AE0B2509E23C00401D8B /* SignatureViewController.swift */; };
+		04F10E4A2500B24100694602 /* ClientListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E492500B24100694602 /* ClientListViewController.swift */; };
+		04F10E4C2500C36100694602 /* ClientDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E4B2500C36100694602 /* ClientDetailsViewController.swift */; };
+		04F10E4E2500E73400694602 /* AdminHomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E4D2500E73400694602 /* AdminHomeViewController.swift */; };
+		04F10E502500F05000694602 /* AddAdminDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E4F2500F05000694602 /* AddAdminDetailsViewController.swift */; };
+		04F10E5225025A7800694602 /* AddArtistViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E5125025A7800694602 /* AddArtistViewController.swift */; };
+		04F10E542502606300694602 /* AdminSettingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E532502606300694602 /* AdminSettingViewController.swift */; };
+		04F10E5625026EB800694602 /* PasscodeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F10E5525026EB800694602 /* PasscodeViewController.swift */; };
+		3B03C1FD24EE626A00481F8C /* ServiceDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B03C1FC24EE626A00481F8C /* ServiceDetailsViewController.swift */; };
+		3B03C1FF24EE7A9A00481F8C /* UploadIDViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B03C1FE24EE7A9A00481F8C /* UploadIDViewController.swift */; };
+		3BCFB0DE24EE365C00E770B5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB0DD24EE365C00E770B5 /* AppDelegate.swift */; };
+		3BCFB0E024EE365C00E770B5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB0DF24EE365C00E770B5 /* SceneDelegate.swift */; };
+		3BCFB0E524EE365C00E770B5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB0E324EE365C00E770B5 /* Main.storyboard */; };
+		3BCFB0E724EE366100E770B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB0E624EE366100E770B5 /* Assets.xcassets */; };
+		3BCFB0EA24EE366100E770B5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB0E824EE366100E770B5 /* LaunchScreen.storyboard */; };
+		3BCFB0F524EE366100E770B5 /* Digital_Tattoo_FormsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB0F424EE366100E770B5 /* Digital_Tattoo_FormsTests.swift */; };
+		3BCFB10024EE366200E770B5 /* Digital_Tattoo_FormsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB0FF24EE366200E770B5 /* Digital_Tattoo_FormsUITests.swift */; };
+		3BCFB10F24EE383C00E770B5 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB10E24EE383C00E770B5 /* HomeViewController.swift */; };
+		3BCFB12324EE3BA800E770B5 /* Poppins-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11124EE3BA700E770B5 /* Poppins-Regular.otf */; };
+		3BCFB12424EE3BA800E770B5 /* Poppins-SemiBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11224EE3BA700E770B5 /* Poppins-SemiBold.otf */; };
+		3BCFB12524EE3BA800E770B5 /* Poppins-ExtraBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11324EE3BA700E770B5 /* Poppins-ExtraBold.otf */; };
+		3BCFB12624EE3BA800E770B5 /* Poppins-Thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11424EE3BA700E770B5 /* Poppins-Thin.otf */; };
+		3BCFB12724EE3BA800E770B5 /* Poppins-BlackItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11524EE3BA700E770B5 /* Poppins-BlackItalic.otf */; };
+		3BCFB12824EE3BA800E770B5 /* Poppins-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11624EE3BA700E770B5 /* Poppins-Bold.otf */; };
+		3BCFB12924EE3BA800E770B5 /* Poppins-BoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11724EE3BA700E770B5 /* Poppins-BoldItalic.otf */; };
+		3BCFB12A24EE3BA800E770B5 /* Poppins-ExtraLight.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11824EE3BA700E770B5 /* Poppins-ExtraLight.otf */; };
+		3BCFB12B24EE3BA800E770B5 /* Poppins-MediumItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11924EE3BA700E770B5 /* Poppins-MediumItalic.otf */; };
+		3BCFB12C24EE3BA800E770B5 /* Poppins-Black.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11A24EE3BA700E770B5 /* Poppins-Black.otf */; };
+		3BCFB12D24EE3BA800E770B5 /* Poppins-ExtraLightItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11B24EE3BA700E770B5 /* Poppins-ExtraLightItalic.otf */; };
+		3BCFB12E24EE3BA800E770B5 /* Poppins-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11C24EE3BA700E770B5 /* Poppins-Medium.otf */; };
+		3BCFB12F24EE3BA800E770B5 /* Poppins-Italic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11D24EE3BA700E770B5 /* Poppins-Italic.otf */; };
+		3BCFB13024EE3BA800E770B5 /* Poppins-SemiBoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11E24EE3BA700E770B5 /* Poppins-SemiBoldItalic.otf */; };
+		3BCFB13124EE3BA800E770B5 /* Poppins-ExtraBoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB11F24EE3BA700E770B5 /* Poppins-ExtraBoldItalic.otf */; };
+		3BCFB13224EE3BA800E770B5 /* Poppins-ThinItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB12024EE3BA700E770B5 /* Poppins-ThinItalic.otf */; };
+		3BCFB13324EE3BA800E770B5 /* Poppins-LightItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB12124EE3BA800E770B5 /* Poppins-LightItalic.otf */; };
+		3BCFB13424EE3BA800E770B5 /* Poppins-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB12224EE3BA800E770B5 /* Poppins-Light.otf */; };
+		3BCFB13624EE41A400E770B5 /* NewUserViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCFB13524EE41A400E770B5 /* NewUserViewController.swift */; };
+		3BCFB13824EE4FB500E770B5 /* Comic Sans MS 400.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3BCFB13724EE4FB500E770B5 /* Comic Sans MS 400.ttf */; };
+		40A4B96B27560E4E00B9622E /* EditArtistViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A4B96A27560E4E00B9622E /* EditArtistViewController.swift */; };
+		800A46C227AD0A4B004A0294 /* AddWaitingListVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 800A46C127AD0A4B004A0294 /* AddWaitingListVC.swift */; };
+		80DA649127954AB60089BCDB /* WaitingListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80DA649027954AB60089BCDB /* WaitingListViewController.swift */; };
+		BA55463C2559A85E0000FC22 /* HTMLGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA55463B2559A85E0000FC22 /* HTMLGenerator.swift */; };
+		BA55463E2559AACD0000FC22 /* WebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA55463D2559AACD0000FC22 /* WebViewController.swift */; };
+		BA894D69255A6E79006932C3 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA894D68255A6E79006932C3 /* Constants.swift */; };
+		BA894D6B255A7A0A006932C3 /* DropboxManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA894D6A255A7A0A006932C3 /* DropboxManager.swift */; };
+		BA93F874E6FC831F7AA8BE32 /* Pods_Digital_Tattoo_Forms.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4F5AC25AB4935E82C5B785F /* Pods_Digital_Tattoo_Forms.framework */; };
+		BAA842AB25555AFF00839DC0 /* SharedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA842AA25555AFF00839DC0 /* SharedData.swift */; };
+		DA02E81225528B1600BC3D5C /* IAPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA02E81125528B1600BC3D5C /* IAPManager.swift */; };
+		DA5F8EAD2553CE2700C6ACDF /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA5F8EAC2553CE2700C6ACDF /* UserModel.swift */; };
+		DA5F8EAF2553CEB700C6ACDF /* UserDefaultsData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA5F8EAE2553CEB700C6ACDF /* UserDefaultsData.swift */; };
+		DAF649282553F56D0007E06C /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF649272553F56D0007E06C /* Extensions.swift */; };
+		DAF6492A25540D500007E06C /* CustomerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF6492925540D500007E06C /* CustomerModel.swift */; };
+		DAF6492C255417390007E06C /* AdminDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF6492B255417390007E06C /* AdminDetailsViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3BCFB0F124EE366100E770B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3BCFB0D224EE365C00E770B5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BCFB0D924EE365C00E770B5;
+			remoteInfo = "Digital Tattoo Forms";
+		};
+		3BCFB0FC24EE366200E770B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3BCFB0D224EE365C00E770B5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BCFB0D924EE365C00E770B5;
+			remoteInfo = "Digital Tattoo Forms";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		011B607ED8931BE20A33AAED /* Pods-Digital Tattoo Forms.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Digital Tattoo Forms.debug.xcconfig"; path = "Target Support Files/Pods-Digital Tattoo Forms/Pods-Digital Tattoo Forms.debug.xcconfig"; sourceTree = "<group>"; };
+		0429D9492536BEAE003FB1BD /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		04334F1824FF5B4A00347E57 /* IllnessViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IllnessViewController.swift; sourceTree = "<group>"; };
+		04418249253812CF0014E3C6 /* SelectPlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectPlanViewController.swift; sourceTree = "<group>"; };
+		0441824E253823DE0014E3C6 /* UpgradePlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpgradePlanViewController.swift; sourceTree = "<group>"; };
+		04418253253828F30014E3C6 /* CurrentPlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentPlanViewController.swift; sourceTree = "<group>"; };
+		044929D324F3CB6200D79B08 /* SigninViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SigninViewController.swift; sourceTree = "<group>"; };
+		044929D624F4D6FC00D79B08 /* Helper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Helper.swift; sourceTree = "<group>"; };
+		0492ADF625060CF100401D8B /* WSManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WSManager.swift; sourceTree = "<group>"; };
+		0492AE0B2509E23C00401D8B /* SignatureViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignatureViewController.swift; sourceTree = "<group>"; };
+		04F10E492500B24100694602 /* ClientListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientListViewController.swift; sourceTree = "<group>"; };
+		04F10E4B2500C36100694602 /* ClientDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientDetailsViewController.swift; sourceTree = "<group>"; };
+		04F10E4D2500E73400694602 /* AdminHomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminHomeViewController.swift; sourceTree = "<group>"; };
+		04F10E4F2500F05000694602 /* AddAdminDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAdminDetailsViewController.swift; sourceTree = "<group>"; };
+		04F10E5125025A7800694602 /* AddArtistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddArtistViewController.swift; sourceTree = "<group>"; };
+		04F10E532502606300694602 /* AdminSettingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSettingViewController.swift; sourceTree = "<group>"; };
+		04F10E5525026EB800694602 /* PasscodeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasscodeViewController.swift; sourceTree = "<group>"; };
+		0EDA6A7752896AEB967FD6D9 /* Pods-Digital Tattoo Forms.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Digital Tattoo Forms.release.xcconfig"; path = "Target Support Files/Pods-Digital Tattoo Forms/Pods-Digital Tattoo Forms.release.xcconfig"; sourceTree = "<group>"; };
+		3B03C1FC24EE626A00481F8C /* ServiceDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceDetailsViewController.swift; sourceTree = "<group>"; };
+		3B03C1FE24EE7A9A00481F8C /* UploadIDViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadIDViewController.swift; sourceTree = "<group>"; };
+		3BCFB0DA24EE365C00E770B5 /* Digital Tattoo Forms.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Digital Tattoo Forms.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BCFB0DD24EE365C00E770B5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3BCFB0DF24EE365C00E770B5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3BCFB0E424EE365C00E770B5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3BCFB0E624EE366100E770B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3BCFB0E924EE366100E770B5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3BCFB0EB24EE366100E770B5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3BCFB0F024EE366100E770B5 /* Digital Tattoo FormsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Digital Tattoo FormsTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BCFB0F424EE366100E770B5 /* Digital_Tattoo_FormsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Digital_Tattoo_FormsTests.swift; sourceTree = "<group>"; };
+		3BCFB0F624EE366200E770B5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3BCFB0FB24EE366200E770B5 /* Digital Tattoo FormsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Digital Tattoo FormsUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BCFB0FF24EE366200E770B5 /* Digital_Tattoo_FormsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Digital_Tattoo_FormsUITests.swift; sourceTree = "<group>"; };
+		3BCFB10124EE366200E770B5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3BCFB10E24EE383C00E770B5 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		3BCFB11124EE3BA700E770B5 /* Poppins-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Regular.otf"; sourceTree = "<group>"; };
+		3BCFB11224EE3BA700E770B5 /* Poppins-SemiBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBold.otf"; sourceTree = "<group>"; };
+		3BCFB11324EE3BA700E770B5 /* Poppins-ExtraBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraBold.otf"; sourceTree = "<group>"; };
+		3BCFB11424EE3BA700E770B5 /* Poppins-Thin.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Thin.otf"; sourceTree = "<group>"; };
+		3BCFB11524EE3BA700E770B5 /* Poppins-BlackItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-BlackItalic.otf"; sourceTree = "<group>"; };
+		3BCFB11624EE3BA700E770B5 /* Poppins-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Bold.otf"; sourceTree = "<group>"; };
+		3BCFB11724EE3BA700E770B5 /* Poppins-BoldItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-BoldItalic.otf"; sourceTree = "<group>"; };
+		3BCFB11824EE3BA700E770B5 /* Poppins-ExtraLight.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraLight.otf"; sourceTree = "<group>"; };
+		3BCFB11924EE3BA700E770B5 /* Poppins-MediumItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-MediumItalic.otf"; sourceTree = "<group>"; };
+		3BCFB11A24EE3BA700E770B5 /* Poppins-Black.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Black.otf"; sourceTree = "<group>"; };
+		3BCFB11B24EE3BA700E770B5 /* Poppins-ExtraLightItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraLightItalic.otf"; sourceTree = "<group>"; };
+		3BCFB11C24EE3BA700E770B5 /* Poppins-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Medium.otf"; sourceTree = "<group>"; };
+		3BCFB11D24EE3BA700E770B5 /* Poppins-Italic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Italic.otf"; sourceTree = "<group>"; };
+		3BCFB11E24EE3BA700E770B5 /* Poppins-SemiBoldItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBoldItalic.otf"; sourceTree = "<group>"; };
+		3BCFB11F24EE3BA700E770B5 /* Poppins-ExtraBoldItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ExtraBoldItalic.otf"; sourceTree = "<group>"; };
+		3BCFB12024EE3BA700E770B5 /* Poppins-ThinItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-ThinItalic.otf"; sourceTree = "<group>"; };
+		3BCFB12124EE3BA800E770B5 /* Poppins-LightItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-LightItalic.otf"; sourceTree = "<group>"; };
+		3BCFB12224EE3BA800E770B5 /* Poppins-Light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Light.otf"; sourceTree = "<group>"; };
+		3BCFB13524EE41A400E770B5 /* NewUserViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewUserViewController.swift; sourceTree = "<group>"; };
+		3BCFB13724EE4FB500E770B5 /* Comic Sans MS 400.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Comic Sans MS 400.ttf"; sourceTree = "<group>"; };
+		40A4B96A27560E4E00B9622E /* EditArtistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditArtistViewController.swift; sourceTree = "<group>"; };
+		800A46C127AD0A4B004A0294 /* AddWaitingListVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWaitingListVC.swift; sourceTree = "<group>"; };
+		80DA649027954AB60089BCDB /* WaitingListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaitingListViewController.swift; sourceTree = "<group>"; };
+		BA55463B2559A85E0000FC22 /* HTMLGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLGenerator.swift; sourceTree = "<group>"; };
+		BA55463D2559AACD0000FC22 /* WebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewController.swift; sourceTree = "<group>"; };
+		BA894D68255A6E79006932C3 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		BA894D6A255A7A0A006932C3 /* DropboxManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropboxManager.swift; sourceTree = "<group>"; };
+		BAA842AA25555AFF00839DC0 /* SharedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedData.swift; sourceTree = "<group>"; };
+		DA02E81125528B1600BC3D5C /* IAPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAPManager.swift; sourceTree = "<group>"; };
+		DA5F8EAC2553CE2700C6ACDF /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		DA5F8EAE2553CEB700C6ACDF /* UserDefaultsData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsData.swift; sourceTree = "<group>"; };
+		DAF649272553F56D0007E06C /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		DAF6492925540D500007E06C /* CustomerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerModel.swift; sourceTree = "<group>"; };
+		DAF6492B255417390007E06C /* AdminDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDetailsViewController.swift; sourceTree = "<group>"; };
+		E4F5AC25AB4935E82C5B785F /* Pods_Digital_Tattoo_Forms.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Digital_Tattoo_Forms.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3BCFB0D724EE365C00E770B5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA93F874E6FC831F7AA8BE32 /* Pods_Digital_Tattoo_Forms.framework in Frameworks */,
+				0429D94A2536BEAE003FB1BD /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0ED24EE366100E770B5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0F824EE366200E770B5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		044929D524F4D6F100D79B08 /* HelperClasses */ = {
+			isa = PBXGroup;
+			children = (
+				0492ADF625060CF100401D8B /* WSManager.swift */,
+				DA02E81125528B1600BC3D5C /* IAPManager.swift */,
+				044929D624F4D6FC00D79B08 /* Helper.swift */,
+				DAF649272553F56D0007E06C /* Extensions.swift */,
+				DA5F8EAE2553CEB700C6ACDF /* UserDefaultsData.swift */,
+				BAA842AA25555AFF00839DC0 /* SharedData.swift */,
+				BA55463B2559A85E0000FC22 /* HTMLGenerator.swift */,
+				BA894D68255A6E79006932C3 /* Constants.swift */,
+				BA894D6A255A7A0A006932C3 /* DropboxManager.swift */,
+			);
+			path = HelperClasses;
+			sourceTree = "<group>";
+		};
+		3BCFB0D124EE365C00E770B5 = {
+			isa = PBXGroup;
+			children = (
+				3BCFB0DC24EE365C00E770B5 /* Digital Tattoo Forms */,
+				3BCFB0F324EE366100E770B5 /* Digital Tattoo FormsTests */,
+				3BCFB0FE24EE366200E770B5 /* Digital Tattoo FormsUITests */,
+				3BCFB0DB24EE365C00E770B5 /* Products */,
+				DCBC6009B3DAC8404C9BE026 /* Pods */,
+				D2345286436E057EDAF48BB6 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		3BCFB0DB24EE365C00E770B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BCFB0DA24EE365C00E770B5 /* Digital Tattoo Forms.app */,
+				3BCFB0F024EE366100E770B5 /* Digital Tattoo FormsTests.xctest */,
+				3BCFB0FB24EE366200E770B5 /* Digital Tattoo FormsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3BCFB0DC24EE365C00E770B5 /* Digital Tattoo Forms */ = {
+			isa = PBXGroup;
+			children = (
+				044929D524F4D6F100D79B08 /* HelperClasses */,
+				DA5F8EAB2553CE0700C6ACDF /* Models */,
+				3BCFB11024EE3B2800E770B5 /* Fonts */,
+				3BCFB10D24EE382200E770B5 /* ViewControllers */,
+				3BCFB0DD24EE365C00E770B5 /* AppDelegate.swift */,
+				3BCFB0DF24EE365C00E770B5 /* SceneDelegate.swift */,
+				3BCFB0E324EE365C00E770B5 /* Main.storyboard */,
+				3BCFB0E624EE366100E770B5 /* Assets.xcassets */,
+				3BCFB0E824EE366100E770B5 /* LaunchScreen.storyboard */,
+				3BCFB0EB24EE366100E770B5 /* Info.plist */,
+			);
+			path = "Digital Tattoo Forms";
+			sourceTree = "<group>";
+		};
+		3BCFB0F324EE366100E770B5 /* Digital Tattoo FormsTests */ = {
+			isa = PBXGroup;
+			children = (
+				3BCFB0F424EE366100E770B5 /* Digital_Tattoo_FormsTests.swift */,
+				3BCFB0F624EE366200E770B5 /* Info.plist */,
+			);
+			path = "Digital Tattoo FormsTests";
+			sourceTree = "<group>";
+		};
+		3BCFB0FE24EE366200E770B5 /* Digital Tattoo FormsUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3BCFB0FF24EE366200E770B5 /* Digital_Tattoo_FormsUITests.swift */,
+				3BCFB10124EE366200E770B5 /* Info.plist */,
+			);
+			path = "Digital Tattoo FormsUITests";
+			sourceTree = "<group>";
+		};
+		3BCFB10D24EE382200E770B5 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				3BCFB10E24EE383C00E770B5 /* HomeViewController.swift */,
+				80DA649027954AB60089BCDB /* WaitingListViewController.swift */,
+				3BCFB13524EE41A400E770B5 /* NewUserViewController.swift */,
+				800A46C127AD0A4B004A0294 /* AddWaitingListVC.swift */,
+				3B03C1FC24EE626A00481F8C /* ServiceDetailsViewController.swift */,
+				3B03C1FE24EE7A9A00481F8C /* UploadIDViewController.swift */,
+				044929D324F3CB6200D79B08 /* SigninViewController.swift */,
+				04334F1824FF5B4A00347E57 /* IllnessViewController.swift */,
+				04F10E492500B24100694602 /* ClientListViewController.swift */,
+				04F10E4B2500C36100694602 /* ClientDetailsViewController.swift */,
+				04F10E4D2500E73400694602 /* AdminHomeViewController.swift */,
+				04F10E4F2500F05000694602 /* AddAdminDetailsViewController.swift */,
+				04F10E5125025A7800694602 /* AddArtistViewController.swift */,
+				04F10E532502606300694602 /* AdminSettingViewController.swift */,
+				DAF6492B255417390007E06C /* AdminDetailsViewController.swift */,
+				40A4B96A27560E4E00B9622E /* EditArtistViewController.swift */,
+				04F10E5525026EB800694602 /* PasscodeViewController.swift */,
+				0492AE0B2509E23C00401D8B /* SignatureViewController.swift */,
+				04418249253812CF0014E3C6 /* SelectPlanViewController.swift */,
+				0441824E253823DE0014E3C6 /* UpgradePlanViewController.swift */,
+				04418253253828F30014E3C6 /* CurrentPlanViewController.swift */,
+				BA55463D2559AACD0000FC22 /* WebViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		3BCFB11024EE3B2800E770B5 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				3BCFB13724EE4FB500E770B5 /* Comic Sans MS 400.ttf */,
+				3BCFB11A24EE3BA700E770B5 /* Poppins-Black.otf */,
+				3BCFB11524EE3BA700E770B5 /* Poppins-BlackItalic.otf */,
+				3BCFB11624EE3BA700E770B5 /* Poppins-Bold.otf */,
+				3BCFB11724EE3BA700E770B5 /* Poppins-BoldItalic.otf */,
+				3BCFB11324EE3BA700E770B5 /* Poppins-ExtraBold.otf */,
+				3BCFB11F24EE3BA700E770B5 /* Poppins-ExtraBoldItalic.otf */,
+				3BCFB11824EE3BA700E770B5 /* Poppins-ExtraLight.otf */,
+				3BCFB11B24EE3BA700E770B5 /* Poppins-ExtraLightItalic.otf */,
+				3BCFB11D24EE3BA700E770B5 /* Poppins-Italic.otf */,
+				3BCFB12224EE3BA800E770B5 /* Poppins-Light.otf */,
+				3BCFB12124EE3BA800E770B5 /* Poppins-LightItalic.otf */,
+				3BCFB11C24EE3BA700E770B5 /* Poppins-Medium.otf */,
+				3BCFB11924EE3BA700E770B5 /* Poppins-MediumItalic.otf */,
+				3BCFB11124EE3BA700E770B5 /* Poppins-Regular.otf */,
+				3BCFB11224EE3BA700E770B5 /* Poppins-SemiBold.otf */,
+				3BCFB11E24EE3BA700E770B5 /* Poppins-SemiBoldItalic.otf */,
+				3BCFB11424EE3BA700E770B5 /* Poppins-Thin.otf */,
+				3BCFB12024EE3BA700E770B5 /* Poppins-ThinItalic.otf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		D2345286436E057EDAF48BB6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0429D9492536BEAE003FB1BD /* StoreKit.framework */,
+				E4F5AC25AB4935E82C5B785F /* Pods_Digital_Tattoo_Forms.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DA5F8EAB2553CE0700C6ACDF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DA5F8EAC2553CE2700C6ACDF /* UserModel.swift */,
+				DAF6492925540D500007E06C /* CustomerModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DCBC6009B3DAC8404C9BE026 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				011B607ED8931BE20A33AAED /* Pods-Digital Tattoo Forms.debug.xcconfig */,
+				0EDA6A7752896AEB967FD6D9 /* Pods-Digital Tattoo Forms.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BCFB0D924EE365C00E770B5 /* Digital Tattoo Forms */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BCFB10424EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo Forms" */;
+			buildPhases = (
+				780EBF9A5A4AB7F77C775836 /* [CP] Check Pods Manifest.lock */,
+				3BCFB0D624EE365C00E770B5 /* Sources */,
+				3BCFB0D724EE365C00E770B5 /* Frameworks */,
+				3BCFB0D824EE365C00E770B5 /* Resources */,
+				76DC26E7757D4ADBB1C376AF /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Digital Tattoo Forms";
+			productName = "Digital Tattoo Forms";
+			productReference = 3BCFB0DA24EE365C00E770B5 /* Digital Tattoo Forms.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3BCFB0EF24EE366100E770B5 /* Digital Tattoo FormsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BCFB10724EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo FormsTests" */;
+			buildPhases = (
+				3BCFB0EC24EE366100E770B5 /* Sources */,
+				3BCFB0ED24EE366100E770B5 /* Frameworks */,
+				3BCFB0EE24EE366100E770B5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BCFB0F224EE366100E770B5 /* PBXTargetDependency */,
+			);
+			name = "Digital Tattoo FormsTests";
+			productName = "Digital Tattoo FormsTests";
+			productReference = 3BCFB0F024EE366100E770B5 /* Digital Tattoo FormsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3BCFB0FA24EE366200E770B5 /* Digital Tattoo FormsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BCFB10A24EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo FormsUITests" */;
+			buildPhases = (
+				3BCFB0F724EE366200E770B5 /* Sources */,
+				3BCFB0F824EE366200E770B5 /* Frameworks */,
+				3BCFB0F924EE366200E770B5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BCFB0FD24EE366200E770B5 /* PBXTargetDependency */,
+			);
+			name = "Digital Tattoo FormsUITests";
+			productName = "Digital Tattoo FormsUITests";
+			productReference = 3BCFB0FB24EE366200E770B5 /* Digital Tattoo FormsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3BCFB0D224EE365C00E770B5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1130;
+				LastUpgradeCheck = 1320;
+				ORGANIZATIONNAME = mac31;
+				TargetAttributes = {
+					3BCFB0D924EE365C00E770B5 = {
+						CreatedOnToolsVersion = 11.3;
+					};
+					3BCFB0EF24EE366100E770B5 = {
+						CreatedOnToolsVersion = 11.3;
+						TestTargetID = 3BCFB0D924EE365C00E770B5;
+					};
+					3BCFB0FA24EE366200E770B5 = {
+						CreatedOnToolsVersion = 11.3;
+						TestTargetID = 3BCFB0D924EE365C00E770B5;
+					};
+				};
+			};
+			buildConfigurationList = 3BCFB0D524EE365C00E770B5 /* Build configuration list for PBXProject "Digital Tattoo Forms" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3BCFB0D124EE365C00E770B5;
+			productRefGroup = 3BCFB0DB24EE365C00E770B5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BCFB0D924EE365C00E770B5 /* Digital Tattoo Forms */,
+				3BCFB0EF24EE366100E770B5 /* Digital Tattoo FormsTests */,
+				3BCFB0FA24EE366200E770B5 /* Digital Tattoo FormsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3BCFB0D824EE365C00E770B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BCFB12C24EE3BA800E770B5 /* Poppins-Black.otf in Resources */,
+				3BCFB13824EE4FB500E770B5 /* Comic Sans MS 400.ttf in Resources */,
+				3BCFB12B24EE3BA800E770B5 /* Poppins-MediumItalic.otf in Resources */,
+				3BCFB12824EE3BA800E770B5 /* Poppins-Bold.otf in Resources */,
+				3BCFB13124EE3BA800E770B5 /* Poppins-ExtraBoldItalic.otf in Resources */,
+				3BCFB12424EE3BA800E770B5 /* Poppins-SemiBold.otf in Resources */,
+				3BCFB12524EE3BA800E770B5 /* Poppins-ExtraBold.otf in Resources */,
+				3BCFB13324EE3BA800E770B5 /* Poppins-LightItalic.otf in Resources */,
+				3BCFB12F24EE3BA800E770B5 /* Poppins-Italic.otf in Resources */,
+				3BCFB13024EE3BA800E770B5 /* Poppins-SemiBoldItalic.otf in Resources */,
+				3BCFB12A24EE3BA800E770B5 /* Poppins-ExtraLight.otf in Resources */,
+				3BCFB0EA24EE366100E770B5 /* LaunchScreen.storyboard in Resources */,
+				3BCFB13224EE3BA800E770B5 /* Poppins-ThinItalic.otf in Resources */,
+				3BCFB12924EE3BA800E770B5 /* Poppins-BoldItalic.otf in Resources */,
+				3BCFB0E724EE366100E770B5 /* Assets.xcassets in Resources */,
+				3BCFB12624EE3BA800E770B5 /* Poppins-Thin.otf in Resources */,
+				3BCFB12324EE3BA800E770B5 /* Poppins-Regular.otf in Resources */,
+				3BCFB12D24EE3BA800E770B5 /* Poppins-ExtraLightItalic.otf in Resources */,
+				3BCFB0E524EE365C00E770B5 /* Main.storyboard in Resources */,
+				3BCFB12724EE3BA800E770B5 /* Poppins-BlackItalic.otf in Resources */,
+				3BCFB13424EE3BA800E770B5 /* Poppins-Light.otf in Resources */,
+				3BCFB12E24EE3BA800E770B5 /* Poppins-Medium.otf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0EE24EE366100E770B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0F924EE366200E770B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		76DC26E7757D4ADBB1C376AF /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Digital Tattoo Forms/Pods-Digital Tattoo Forms-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Digital Tattoo Forms/Pods-Digital Tattoo Forms-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Digital Tattoo Forms/Pods-Digital Tattoo Forms-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		780EBF9A5A4AB7F77C775836 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Digital Tattoo Forms-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3BCFB0D624EE365C00E770B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				044929D424F3CB6200D79B08 /* SigninViewController.swift in Sources */,
+				04418254253828F30014E3C6 /* CurrentPlanViewController.swift in Sources */,
+				40A4B96B27560E4E00B9622E /* EditArtistViewController.swift in Sources */,
+				DA02E81225528B1600BC3D5C /* IAPManager.swift in Sources */,
+				04F10E5225025A7800694602 /* AddArtistViewController.swift in Sources */,
+				3B03C1FF24EE7A9A00481F8C /* UploadIDViewController.swift in Sources */,
+				0492AE0C2509E23C00401D8B /* SignatureViewController.swift in Sources */,
+				BA55463C2559A85E0000FC22 /* HTMLGenerator.swift in Sources */,
+				0441824F253823DE0014E3C6 /* UpgradePlanViewController.swift in Sources */,
+				BA894D6B255A7A0A006932C3 /* DropboxManager.swift in Sources */,
+				DAF6492A25540D500007E06C /* CustomerModel.swift in Sources */,
+				BA894D69255A6E79006932C3 /* Constants.swift in Sources */,
+				80DA649127954AB60089BCDB /* WaitingListViewController.swift in Sources */,
+				BAA842AB25555AFF00839DC0 /* SharedData.swift in Sources */,
+				800A46C227AD0A4B004A0294 /* AddWaitingListVC.swift in Sources */,
+				3B03C1FD24EE626A00481F8C /* ServiceDetailsViewController.swift in Sources */,
+				DA5F8EAD2553CE2700C6ACDF /* UserModel.swift in Sources */,
+				04F10E4A2500B24100694602 /* ClientListViewController.swift in Sources */,
+				BA55463E2559AACD0000FC22 /* WebViewController.swift in Sources */,
+				DAF6492C255417390007E06C /* AdminDetailsViewController.swift in Sources */,
+				04334F1924FF5B4A00347E57 /* IllnessViewController.swift in Sources */,
+				3BCFB0DE24EE365C00E770B5 /* AppDelegate.swift in Sources */,
+				3BCFB0E024EE365C00E770B5 /* SceneDelegate.swift in Sources */,
+				0492ADF725060CF200401D8B /* WSManager.swift in Sources */,
+				04F10E5625026EB800694602 /* PasscodeViewController.swift in Sources */,
+				3BCFB13624EE41A400E770B5 /* NewUserViewController.swift in Sources */,
+				04F10E4C2500C36100694602 /* ClientDetailsViewController.swift in Sources */,
+				04F10E4E2500E73400694602 /* AdminHomeViewController.swift in Sources */,
+				DA5F8EAF2553CEB700C6ACDF /* UserDefaultsData.swift in Sources */,
+				04F10E502500F05000694602 /* AddAdminDetailsViewController.swift in Sources */,
+				DAF649282553F56D0007E06C /* Extensions.swift in Sources */,
+				3BCFB10F24EE383C00E770B5 /* HomeViewController.swift in Sources */,
+				04F10E542502606300694602 /* AdminSettingViewController.swift in Sources */,
+				044929D724F4D6FC00D79B08 /* Helper.swift in Sources */,
+				0441824A253812CF0014E3C6 /* SelectPlanViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0EC24EE366100E770B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BCFB0F524EE366100E770B5 /* Digital_Tattoo_FormsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BCFB0F724EE366200E770B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BCFB10024EE366200E770B5 /* Digital_Tattoo_FormsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3BCFB0F224EE366100E770B5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BCFB0D924EE365C00E770B5 /* Digital Tattoo Forms */;
+			targetProxy = 3BCFB0F124EE366100E770B5 /* PBXContainerItemProxy */;
+		};
+		3BCFB0FD24EE366200E770B5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BCFB0D924EE365C00E770B5 /* Digital Tattoo Forms */;
+			targetProxy = 3BCFB0FC24EE366200E770B5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		3BCFB0E324EE365C00E770B5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3BCFB0E424EE365C00E770B5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		3BCFB0E824EE366100E770B5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3BCFB0E924EE366100E770B5 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3BCFB10224EE366200E770B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3BCFB10324EE366200E770B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3BCFB10524EE366200E770B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 011B607ED8931BE20A33AAED /* Pods-Digital Tattoo Forms.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8C8X94D54;
+				INFOPLIST_FILE = "Digital Tattoo Forms/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-Forms";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		3BCFB10624EE366200E770B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0EDA6A7752896AEB967FD6D9 /* Pods-Digital Tattoo Forms.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8C8X94D54;
+				INFOPLIST_FILE = "Digital Tattoo Forms/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-Forms";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		3BCFB10824EE366200E770B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T5DY39F2BR;
+				INFOPLIST_FILE = "Digital Tattoo FormsTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-FormsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Digital Tattoo Forms.app/Digital Tattoo Forms";
+			};
+			name = Debug;
+		};
+		3BCFB10924EE366200E770B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T5DY39F2BR;
+				INFOPLIST_FILE = "Digital Tattoo FormsTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-FormsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Digital Tattoo Forms.app/Digital Tattoo Forms";
+			};
+			name = Release;
+		};
+		3BCFB10B24EE366200E770B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T5DY39F2BR;
+				INFOPLIST_FILE = "Digital Tattoo FormsUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-FormsUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Digital Tattoo Forms";
+			};
+			name = Debug;
+		};
+		3BCFB10C24EE366200E770B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = T5DY39F2BR;
+				INFOPLIST_FILE = "Digital Tattoo FormsUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.etst.Digital-Tattoo-FormsUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Digital Tattoo Forms";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3BCFB0D524EE365C00E770B5 /* Build configuration list for PBXProject "Digital Tattoo Forms" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BCFB10224EE366200E770B5 /* Debug */,
+				3BCFB10324EE366200E770B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BCFB10424EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo Forms" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BCFB10524EE366200E770B5 /* Debug */,
+				3BCFB10624EE366200E770B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BCFB10724EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo FormsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BCFB10824EE366200E770B5 /* Debug */,
+				3BCFB10924EE366200E770B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BCFB10A24EE366200E770B5 /* Build configuration list for PBXNativeTarget "Digital Tattoo FormsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BCFB10B24EE366200E770B5 /* Debug */,
+				3BCFB10C24EE366200E770B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3BCFB0D224EE365C00E770B5 /* Project object */;
+}
